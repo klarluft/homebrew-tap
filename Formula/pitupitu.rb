@@ -12,23 +12,23 @@ class Pitupitu < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/klarluft/pitupitu/releases/download/v0.15.2/pitupitu-aarch64-apple-darwin.tar.gz"
-      sha256 "872039903c7aaea75be589faf13427cf5aac6250c91ceea8ad99e400fc3c41d5"
+      url "https://github.com/klarluft/pitupitu/releases/download/v0.16.0/pitupitu-aarch64-apple-darwin.tar.gz"
+      sha256 "9a6632382420bbe790377eb549d0b79f5f3638f3c3c74c4dde6c139672e19730"
     end
     on_intel do
-      url "https://github.com/klarluft/pitupitu/releases/download/v0.15.2/pitupitu-x86_64-apple-darwin.tar.gz"
-      sha256 "50dbcbf5ba5ea49b25d60d2fbafa7212f879e6387d3c10044b9c91acab28b01d"
+      url "https://github.com/klarluft/pitupitu/releases/download/v0.16.0/pitupitu-x86_64-apple-darwin.tar.gz"
+      sha256 "4343469cc45447ba6f8b75cdf588b5337a1a5fc06026dfc1e9b3daf9b38f9fac"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/klarluft/pitupitu/releases/download/v0.15.2/pitupitu-aarch64-unknown-linux-musl.tar.gz"
-      sha256 "b8593d73280e9e990e673d84db50ea89bf0ee2fd571a17904b0844568a48865d"
+      url "https://github.com/klarluft/pitupitu/releases/download/v0.16.0/pitupitu-aarch64-unknown-linux-musl.tar.gz"
+      sha256 "13c8abb0feb712a250cb52c7ad5c68b9a0e9aab4670fc270d3327decd9171ef0"
     end
     on_intel do
-      url "https://github.com/klarluft/pitupitu/releases/download/v0.15.2/pitupitu-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "e693f8127bddfaace22fa669a97a28b0e67b886eceea4288210893b756519fb5"
+      url "https://github.com/klarluft/pitupitu/releases/download/v0.16.0/pitupitu-x86_64-unknown-linux-musl.tar.gz"
+      sha256 "5f82fba4dabc8b9647e74de8fe007906db3861c4be62fa841bbf2a2dcc618f8e"
     end
   end
 
