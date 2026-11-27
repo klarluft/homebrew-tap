@@ -5,30 +5,45 @@
 # result to the release as `pitupitu.rb`. klarluft/homebrew-tap copies that
 # file in as it is, so the formula and the binaries it points at come from
 # the same run. Homebrew reads the version from the `v…` in the URLs.
+#
+# The placeholder below the license becomes the bottle block: one bottle per platform, made by
+# `bottle.sh` from the same tarballs. Homebrew pours a bottle as it is,
+# while installing a formula without one counts as building from source,
+# which Homebrew refuses on a Mac whose Xcode or Command Line Tools are
+# older than it wants (on Linux, without a compiler), though nothing here
+# is compiled.
 class Pitupitu < Formula
   desc "Links this machine's coding agents to pitupitu, a voice assistant"
   homepage "https://pitupitu.chat"
   license "Apache-2.0"
 
+  bottle do
+    root_url "https://github.com/klarluft/pitupitu/releases/download/v0.16.1"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia: "16949a96f38aa0cec1d3f7e1e02e44447a350992ec73453355ed55bf867a07ea"
+    sha256 cellar: :any_skip_relocation, sequoia:       "76e7e557ff2fec40a3de1366fc479974912ab80b4d664b42f11c6e85be8089dd"
+    sha256 cellar: :any_skip_relocation, arm64_linux:   "886e5f3d7eeec05dc2bf29192717ccbd864163a0e77c9e4a22f6f74b3772a755"
+    sha256 cellar: :any_skip_relocation, x86_64_linux:  "0eab0971426c7962fc6fb1bd7db3b96cc87c8e29ec283a0c84bed28fc1e6a297"
+  end
+
   on_macos do
     on_arm do
-      url "https://github.com/klarluft/pitupitu/releases/download/v0.16.0/pitupitu-aarch64-apple-darwin.tar.gz"
-      sha256 "9a6632382420bbe790377eb549d0b79f5f3638f3c3c74c4dde6c139672e19730"
+      url "https://github.com/klarluft/pitupitu/releases/download/v0.16.1/pitupitu-aarch64-apple-darwin.tar.gz"
+      sha256 "ffa2f84a087d22f38e3ae082e17a1e289e18cf617a393722daf93900168c1f14"
     end
     on_intel do
-      url "https://github.com/klarluft/pitupitu/releases/download/v0.16.0/pitupitu-x86_64-apple-darwin.tar.gz"
-      sha256 "4343469cc45447ba6f8b75cdf588b5337a1a5fc06026dfc1e9b3daf9b38f9fac"
+      url "https://github.com/klarluft/pitupitu/releases/download/v0.16.1/pitupitu-x86_64-apple-darwin.tar.gz"
+      sha256 "5b1e1b64f354096bf6ad8f97f08c6ea9191e1baed96e13207313994f9d7fcc9f"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/klarluft/pitupitu/releases/download/v0.16.0/pitupitu-aarch64-unknown-linux-musl.tar.gz"
-      sha256 "13c8abb0feb712a250cb52c7ad5c68b9a0e9aab4670fc270d3327decd9171ef0"
+      url "https://github.com/klarluft/pitupitu/releases/download/v0.16.1/pitupitu-aarch64-unknown-linux-musl.tar.gz"
+      sha256 "c39160ea176a6c444c58d633909f39d0ea1d3b85b9e0ad57c6a7e3477adad799"
     end
     on_intel do
-      url "https://github.com/klarluft/pitupitu/releases/download/v0.16.0/pitupitu-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "5f82fba4dabc8b9647e74de8fe007906db3861c4be62fa841bbf2a2dcc618f8e"
+      url "https://github.com/klarluft/pitupitu/releases/download/v0.16.1/pitupitu-x86_64-unknown-linux-musl.tar.gz"
+      sha256 "f50abcd790393ae8df3a189c0316476595958178b100d03e1a5fd3325575a404"
     end
   end
 
