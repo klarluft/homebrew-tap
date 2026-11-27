@@ -18,32 +18,32 @@ class Pitupitu < Formula
   license "Apache-2.0"
 
   bottle do
-    root_url "https://github.com/klarluft/pitupitu/releases/download/v0.16.1"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia: "16949a96f38aa0cec1d3f7e1e02e44447a350992ec73453355ed55bf867a07ea"
-    sha256 cellar: :any_skip_relocation, sequoia:       "76e7e557ff2fec40a3de1366fc479974912ab80b4d664b42f11c6e85be8089dd"
-    sha256 cellar: :any_skip_relocation, arm64_linux:   "886e5f3d7eeec05dc2bf29192717ccbd864163a0e77c9e4a22f6f74b3772a755"
-    sha256 cellar: :any_skip_relocation, x86_64_linux:  "0eab0971426c7962fc6fb1bd7db3b96cc87c8e29ec283a0c84bed28fc1e6a297"
+    root_url "https://github.com/klarluft/pitupitu/releases/download/v0.16.2"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia: "1d09c53e1c503366d5db8171f371e0c12edeca6756268453e4061228d284a52d"
+    sha256 cellar: :any_skip_relocation, sequoia:       "68ebe93120e35f737868227ef27fbe31195d56e4367757eaa47a132fde5c0fb8"
+    sha256 cellar: :any_skip_relocation, arm64_linux:   "b2c74f8da598b11ca23b385dfb0b951e16b5af8089cac5629f5dad23a0d93f5b"
+    sha256 cellar: :any_skip_relocation, x86_64_linux:  "c0d74215817f42f3601f902cb1fc7f4113a3577ba160ab0658d1f67439b64c0b"
   end
 
   on_macos do
     on_arm do
-      url "https://github.com/klarluft/pitupitu/releases/download/v0.16.1/pitupitu-aarch64-apple-darwin.tar.gz"
-      sha256 "ffa2f84a087d22f38e3ae082e17a1e289e18cf617a393722daf93900168c1f14"
+      url "https://github.com/klarluft/pitupitu/releases/download/v0.16.2/pitupitu-aarch64-apple-darwin.tar.gz"
+      sha256 "e5d085b17a4e61d55bdff974474a0a8f0f5c536502ec002a3fe91e616031eb76"
     end
     on_intel do
-      url "https://github.com/klarluft/pitupitu/releases/download/v0.16.1/pitupitu-x86_64-apple-darwin.tar.gz"
-      sha256 "5b1e1b64f354096bf6ad8f97f08c6ea9191e1baed96e13207313994f9d7fcc9f"
+      url "https://github.com/klarluft/pitupitu/releases/download/v0.16.2/pitupitu-x86_64-apple-darwin.tar.gz"
+      sha256 "530b9301a3db2bea9a5c833f71a00143b8a487cbd4f36682df969e504f228517"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/klarluft/pitupitu/releases/download/v0.16.1/pitupitu-aarch64-unknown-linux-musl.tar.gz"
-      sha256 "c39160ea176a6c444c58d633909f39d0ea1d3b85b9e0ad57c6a7e3477adad799"
+      url "https://github.com/klarluft/pitupitu/releases/download/v0.16.2/pitupitu-aarch64-unknown-linux-musl.tar.gz"
+      sha256 "29a8bffcd26fc673e4b1991f9371eb4a03d7299ef42e660677d644b642f65337"
     end
     on_intel do
-      url "https://github.com/klarluft/pitupitu/releases/download/v0.16.1/pitupitu-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "f50abcd790393ae8df3a189c0316476595958178b100d03e1a5fd3325575a404"
+      url "https://github.com/klarluft/pitupitu/releases/download/v0.16.2/pitupitu-x86_64-unknown-linux-musl.tar.gz"
+      sha256 "13d0804ed83b207f0c0769ffb5b3ab21bb66a350821656160599286888c860bd"
     end
   end
 
